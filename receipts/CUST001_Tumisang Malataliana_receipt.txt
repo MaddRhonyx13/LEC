@@ -1,0 +1,5 @@
+=== LEC BILL RECEIPT ===
+Customer: Tumisang Malataliana
+Usage: 350.0 kWh
+Bill Amount: M520.0
+=========================

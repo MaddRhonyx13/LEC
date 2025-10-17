@@ -1,0 +1,5 @@
+=== LEC BILL RECEIPT ===
+Customer: wertyui
+Usage: 123.0 kWh
+Bill Amount: M154.5
+=========================
